@@ -1,0 +1,32 @@
+{
+  "fetch_utc": "2027-01-01T03:37:20Z",
+  "proofs": [
+    {
+      "proof": 1,
+      "country": "Germany",
+      "domain": "Energy (wind)",
+      "source": "https://api.open-meteo.com/v1/forecast?latitude=52.5200&longitude=13.4050&hourly=wind_speed_10m,wind_gusts_10m,temperature_2m&forecast_days=1&timezone=UTC",
+      "file": "data/openmeteo_germany_wind.json",
+      "units": "km/h, km/h, C",
+      "reading": "max hourly wind 20.7 km/h at 2027-01-01T22:00 UTC"
+    },
+    {
+      "proof": 2,
+      "country": "France",
+      "domain": "Aerospace (space weather)",
+      "source": "https://services.swpc.noaa.gov/products/noaa-planetary-k-index.json",
+      "file": "data/noaa_swpc_kp.json",
+      "units": "Kp index",
+      "reading": "latest Kp 2.67 at 2027-01-01T00:00:00 UTC (cached last 24 of 57 records)"
+    },
+    {
+      "proof": 3,
+      "country": "Italy",
+      "domain": "Marine/Luxury (sea surface temp)",
+      "source": "https://marine-api.open-meteo.com/v1/marine?latitude=44.4056&longitude=8.9463&hourly=sea_surface_temperature,wave_height,wave_period&forecast_days=1&timezone=UTC",
+      "file": "data/openmeteo_italy_marine.json",
+      "units": "C, m, s",
+      "reading": "sea surface temperature 15.0 C (constant) on 2027-01-01"
+    }
+  ]
+}
