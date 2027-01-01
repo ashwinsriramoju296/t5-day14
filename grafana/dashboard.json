@@ -1,0 +1,27 @@
+{
+  "dashboard": {
+    "title": "Track 5 Day 14 Observations",
+    "uid": "t5-day14-obs",
+    "panels": [
+      {
+        "id": 1,
+        "title": "Germany wind speed (km/h)",
+        "type": "timeseries",
+        "targets": [{"refId": "A", "expr": "wind_speed_10m"}]
+      },
+      {
+        "id": 2,
+        "title": "France Kp index",
+        "type": "timeseries",
+        "targets": [{"refId": "A", "expr": "kp_index"}]
+      },
+      {
+        "id": 3,
+        "title": "Italy sea surface temp (C)",
+        "type": "timeseries",
+        "targets": [{"refId": "A", "expr": "sst_c"}]
+      }
+    ],
+    "schemaVersion": 39
+  }
+}
