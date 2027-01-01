@@ -1,0 +1,27 @@
+{
+  "title": "Track 5 Day 14 Observation Alerts",
+  "uid": "t5-day14-alerts",
+  "rules": [
+    {
+      "title": "Germany wind gale alert",
+      "condition": "wind_kmh >= 50.0",
+      "for": "10m",
+      "labels": {"severity": "warning"},
+      "annotations": {"summary": "Wind speed crossed 50 km/h gale threshold"}
+    },
+    {
+      "title": "France Kp storm alert",
+      "condition": "kp >= 5.0",
+      "for": "15m",
+      "labels": {"severity": "warning"},
+      "annotations": {"summary": "Planetary Kp crossed 5.0 (G1 storm)"}
+    },
+    {
+      "title": "Italy marine heat alert",
+      "condition": "sst_c >= 28.0",
+      "for": "30m",
+      "labels": {"severity": "warning"},
+      "annotations": {"summary": "Sea surface temp crossed 28 C marine heat threshold"}
+    }
+  ]
+}
